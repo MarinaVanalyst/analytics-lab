@@ -1,6 +1,6 @@
 # Marina V. Analytics Lab
 
-> **Work in progress.** I am a beginner in web analytics, and I am still learning. I build this site step by step, and some parts are not tracked yet.
+> **Work in progress.**  I build this site step by step, and some parts are not tracked yet.
 
 A practice website for Google Tag Manager and GA4. It is hosted free on GitHub Pages.
 
