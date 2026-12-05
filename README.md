@@ -13,7 +13,7 @@ Live site: https://marinavanalyst.github.io/analytics-lab/
 | Install Google Tag Manager on all pages | Done |
 | Connect GA4, and test page views in DebugView | Done |
 | Set automatic events, so that nothing counts twice | Done |
-| Read page data with dataLayer variables | Next |
+| Read page data with dataLayer variables | Done |
 | Track button clicks, downloads and the contact form | Not started yet |
 | Add a cookie consent banner | Not started yet |
 | Check data quality on a schedule | Not started yet |
