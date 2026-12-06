@@ -335,6 +335,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 16px 40px; }
 }
 
 .card p { color: var(--muted); margin-bottom: 0; }
+.card p + p { margin-top: 12px; }
 
 .card-visual {
   height: 150px;
