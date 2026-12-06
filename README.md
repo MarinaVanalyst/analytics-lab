@@ -14,8 +14,8 @@ Live site: https://marinavanalyst.github.io/analytics-lab/
 | Connect GA4, and test page views in DebugView | Done |
 | Set automatic events, so that nothing counts twice | Done |
 | Read page data with dataLayer variables | Done |
-| Track button clicks, downloads and the contact form | Next |
-| Add a cookie consent banner | Not started yet |
+| Track button clicks, downloads and the contact form | Done |
+| Add a cookie consent banner | Next |
 | Check data quality on a schedule | Not started yet |
 | Build my first report in Looker Studio | Not started yet |
 
