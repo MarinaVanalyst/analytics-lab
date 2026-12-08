@@ -11,12 +11,14 @@ Live site: https://marinavanalyst.github.io/analytics-lab/
 | Step | Status |
 | --- | --- |
 | Install Google Tag Manager on all pages | Done |
-| Connect GA4, and test page views in DebugView | Done |
+| Connect GA4, and test each tag in DebugView | Done |
 | Set automatic events, so that nothing counts twice | Done |
-| Read page data with dataLayer variables | Done |
+| Send page data from the dataLayer, with custom dimensions | Done |
 | Track button clicks | Done |
-| Track downloads and the contact form | Next |
+| Track the contact form as a key event | Done |
+| Track file downloads, outbound links and scroll depth | Next |
 | Add a cookie consent banner | Not started yet |
+| Write a full tracking plan for this site | Not started yet |
 | Check data quality on a schedule | Not started yet |
 | Build my first report in Looker Studio | Not started yet |
 
