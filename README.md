@@ -16,8 +16,8 @@ Live site: https://marinavanalyst.github.io/analytics-lab/
 | Send page data from the dataLayer, with custom dimensions | Done |
 | Track button clicks | Done |
 | Track the contact form as a key event | Done |
-| Track file downloads, outbound links and scroll depth | Next |
-| Add a cookie consent banner | Not started yet |
+| Track file downloads, outbound links and scroll depth | Done |
+| Add a cookie consent banner | Next |
 | Write a full tracking plan for this site | Not started yet |
 | Check data quality on a schedule | Not started yet |
 | Build my first report in Looker Studio | Not started yet |
